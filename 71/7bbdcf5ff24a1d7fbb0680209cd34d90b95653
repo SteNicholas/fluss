@@ -1,0 +1,73 @@
+fluss-rust/crates/fluss/src/client/write/sender.rs
+  s_a01e5681fac2d8::t_a36c2cc3836358 27-30,66-94,166-170,176,245,274,387-389,442-451,463,468,478-481,488-529,589-722,807-810,904-906,916-922,925,927-971,1031,1047-1048,1052,1063-1071,1073-1075,1092,1108-1110,1112-1115,1121-1136,1138,1140,1143-1172,1175-1194,1307,1309-1311,1346,1348-1349,1379,1389,1402,1413,1462,1626-1636,1873-1874,1895-1898,1916-1919,1972,2224,2238,2244,2246-2249,2251-2256,2258-2272,2694,2706,3419,3430,3504,3515,3571,3582,3693,3704,3763,3774,4041
+website/docs/apis/python/error-handling.md
+  s_ddcb42cf3f9a23::t_2b5dce6af18262 97,130
+fluss-rust/website/docs/user-guide/python/error-handling.md
+  s_ddcb42cf3f9a23::t_587583305dbcd3 133
+fluss-rust/website/docs/user-guide/python/example/partitioned-tables.md
+  s_ddcb42cf3f9a23::t_37244b7dd9a99e 13-15
+website/docs/apis/cpp/error-handling.md
+  s_ddcb42cf3f9a23::t_9997c74c5384ea 145,182,239
+fluss-rust/crates/fluss/src/client/write/accumulator.rs
+  s_a01e5681fac2d8::t_8b11cc066bf272 2351-2353
+  s_a01e5681fac2d8::t_44540a17e23cf6 4460
+  s_a01e5681fac2d8::t_26f3678fea67a3 4464-4466
+  s_a01e5681fac2d8::t_622d38633c852f 4468-4529
+  s_a01e5681fac2d8::t_c0fba1d194e4e4 4459,4531-4564
+  s_a01e5681fac2d8::t_d3cb63b1eaee9b 4566-4619
+  s_a01e5681fac2d8::t_ab09b26269c4a2 4461-4463
+  s_a01e5681fac2d8::t_1180d13391b29b 4622-4852
+  s_a01e5681fac2d8::t_3f38a9d08083e5 4620
+  s_a01e5681fac2d8::t_c1d34daca4274e 4448-4449
+  s_a01e5681fac2d8::t_0df1fe054b719b 29-30,275,287-289,314,363-376,405-411,413-422,441-514,532-539,559,566-569,575-580,587-593,606-612,617-622,629-642,673,692,701-706,733-738,750,760-779,793-795,837-838,841-854,857,868-870,879,882-883,889-905,908,926-927,952,1241-1245,1248-1251,1253-1254,1259,1262,1268-1287,1294-1296,1552,1557-1562,1697-1820,1997-2004,2013-2035,2050-2054,2057,2165-2167,2173-2296,2304,2315,2320,2335,2343-2350,2354,4467,4530,4565,4621,4853
+  s_a01e5681fac2d8::t_88642a196349c9 4450-4452
+  s_a01e5681fac2d8::t_f6da9093b5722c 4456-4458
+  s_a01e5681fac2d8::t_6f5732ec81f8ee 4453-4455
+website/docs/apis/rust/error-handling.md
+  s_ddcb42cf3f9a23::t_587b5c5cddea99 121,169
+fluss-rust/website/docs/user-guide/rust/example/partitioned-tables.md
+  s_ddcb42cf3f9a23::t_fb7101dfa2df9d 41-43
+fluss-rust/crates/fluss/src/metadata/table.rs
+  s_a01e5681fac2d8::t_b01631fbed4a57 1193,1213-1215,1248-1251,1263-1580,1634-1648,2261-2557
+website/docs/apis/rust/example/partitioned-tables.md
+  s_ddcb42cf3f9a23::t_029ccd2b11ce1c 41-43
+fluss-rust/crates/fluss/src/cluster/cluster.rs
+  s_a01e5681fac2d8::t_cb9acfb93fd888 135-172,821-824,848-874
+website/docs/apis/cpp/example/partitioned-tables.md
+  s_ddcb42cf3f9a23::t_9b71b4e2678cde 39-41
+website/docs/apis/python/example/partitioned-tables.md
+  s_ddcb42cf3f9a23::t_f8769dc20026cc 13-15
+fluss-rust/crates/fluss/src/client/metadata.rs
+  s_a01e5681fac2d8::t_d8cf2a0c28c283 357-378
+  s_a01e5681fac2d8::t_6b1c84bf8ab80c 1415-1429
+fluss-rust/website/docs/user-guide/cpp/error-handling.md
+  s_ddcb42cf3f9a23::t_5213578aecbd96 205,262
+fluss-rust/website/docs/user-guide/cpp/example/partitioned-tables.md
+  s_ddcb42cf3f9a23::t_d6b4ffbdb60ad1 39-41
+fluss-rust/website/docs/user-guide/rust/error-handling.md
+  s_ddcb42cf3f9a23::t_0d3b74c46f30c9 172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "717bbdcf5ff24a1d7fbb0680209cd34d90b95653",
+  "prompts": {},
+  "sessions": {
+    "s_a01e5681fac2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fcd-1804-7050-82ac-4fcb33e89c16",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_ddcb42cf3f9a23": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27018-36fc-7c50-aaa1-f9da46bc8ae3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
