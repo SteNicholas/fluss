@@ -32,16 +32,22 @@ fluss-server/src/test/java/org/apache/fluss/server/metadata/TabletServerMetadata
   s_ef9ef00a55c2a1::t_21e79cd345a2b3 828-829
 fluss-server/src/main/java/org/apache/fluss/server/tablet/TabletService.java
   s_a01e5681fac2d8::t_af9d2573a9b7b3 825
+  s_a01e5681fac2d8::t_508cb4ab91d3c6 825
 fluss-server/src/test/java/org/apache/fluss/server/tablet/TabletServiceTest.java
   s_a01e5681fac2d8::t_924bd336574359 252
+  s_a01e5681fac2d8::t_a1f69e57a6f21b 252
 fluss-server/src/main/java/org/apache/fluss/server/tablet/consumer/group/ConsumerGroupManager.java
   s_a01e5681fac2d8::t_91a1aa031d0f5f 171-176,548
+  s_a01e5681fac2d8::t_6dd7356ecb8df5 171-176,548
 fluss-server/src/main/java/org/apache/fluss/server/tablet/consumer/group/ConsumerOffsetSchema.java
   s_a01e5681fac2d8::t_5558da4bf218bd 175
+  s_a01e5681fac2d8::t_bb90ad6f4ecdf5 175
 fluss-server/src/test/java/org/apache/fluss/server/tablet/consumer/group/ConsumerGroupManagerFetchTest.java
   s_a01e5681fac2d8::t_31d82c29bef482 128
+  s_a01e5681fac2d8::t_d9c420312a9aea 128
 fluss-server/src/test/java/org/apache/fluss/server/tablet/consumer/group/ConsumerOffsetSchemaTest.java
   s_a01e5681fac2d8::t_480836ee748c12 74,95,106,121,132,145,212,240
+  s_a01e5681fac2d8::t_e53d674121c4cf 74,95,106,121,132,145,212,240
 ---
 {
   "schema_version": "authorship/3.0.0",
