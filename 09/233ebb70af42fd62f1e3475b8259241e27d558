@@ -7,6 +7,7 @@ fluss-server/src/main/java/org/apache/fluss/server/metadata/TabletServerMetadata
   s_ef9ef00a55c2a1::t_41a08ffeacbd5e 217-221,226,248-251,295,303,310,313-318,313-315,317-318,344,371-375,371,373-375,396,402,408-411,522-523,543-551,559,574,631-632,635-639,697-701,697-719,697,699-701,703-709,703-719,711-719,713-719
   s_cc96b5f9cb789a::t_86a295b9d63d7d 402-411
   s_ef9ef00a55c2a1::t_e1aa0c82749d58 405-407
+  s_a01e5681fac2d8::t_3ff1209feddd8b 33,219,226,295,310,313-314,318,344,371-375,396,408-411,522-523,543-551,559,574,582-596,631-632,635-639,697-721
 fluss-server/src/main/java/org/apache/fluss/server/metadata/TabletServerMetadataProvider.java
   s_1eaca4535c03a4::t_4604a039a5aab5 105
   s_cc96b5f9cb789a::t_e7b3e60d358830 103
@@ -31,6 +32,7 @@ fluss-server/src/test/java/org/apache/fluss/server/metadata/TabletServerMetadata
   s_ef9ef00a55c2a1::t_0aee85efc2984a 355,362,664-674
   s_1eaca4535c03a4::t_856220fd108331 70,78,116,353
   s_ef9ef00a55c2a1::t_21e79cd345a2b3 828-829
+  s_a01e5681fac2d8::t_2ee1c19e910692 70,78,116,353,355,361-366,410-416,658,679,690,699-700,712,714,715-716,809-810,823,841,852-853,871,883-885,899,903-904,906,908-909,912,934-936,1352-1360
 fluss-server/src/main/java/org/apache/fluss/server/tablet/TabletService.java
   s_a01e5681fac2d8::t_af9d2573a9b7b3 825
   s_a01e5681fac2d8::t_508cb4ab91d3c6 825
