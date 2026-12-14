@@ -27,6 +27,7 @@ fluss-rust/crates/fluss/src/client/metadata.rs
   s_a01e5681fac2d8::t_6b1c84bf8ab80c 1415-1429
   s_a01e5681fac2d8::t_d8cf2a0c28c283 357-378
   s_a01e5681fac2d8::t_ece86280044e4e 357-378
+  s_a01e5681fac2d8::t_3a9170c74b619c 357-378
 website/docs/apis/rust/error-handling.md
   s_ddcb42cf3f9a23::t_587b5c5cddea99 121,169
 fluss-rust/crates/fluss/src/cluster/cluster.rs
