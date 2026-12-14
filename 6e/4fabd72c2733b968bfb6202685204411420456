@@ -4,6 +4,7 @@ fluss-rust/crates/fluss/src/client/metadata.rs
   s_a01e5681fac2d8::t_6b1c84bf8ab80c 1415-1429
   s_a01e5681fac2d8::t_d8cf2a0c28c283 357-378
   s_a01e5681fac2d8::t_ece86280044e4e 357-378
+  s_a01e5681fac2d8::t_3a9170c74b619c 357-378
 fluss-rust/crates/fluss/src/client/write/accumulator.rs
   s_a01e5681fac2d8::t_c0fba1d194e4e4 4461,4533-4566,4533-4553,4533-4535,4556-4566,4556-4561,4563-4566,4564-4566
   s_a01e5681fac2d8::t_ab09b26269c4a2 4463-4465
