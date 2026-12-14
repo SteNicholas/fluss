@@ -1,0 +1,37 @@
+fluss-rpc/src/main/proto/FlussApi.proto
+  s_a01e5681fac2d8::t_a20bd65a14cb0d 1035-1038
+fluss-rust/crates/fluss/src/proto/fluss.rs
+  s_a01e5681fac2d8::t_1b91fe58edd17f 1356-1359
+fluss-rust/crates/fluss/src/test_utils.rs
+  s_a01e5681fac2d8::t_6cb46726993b48 327
+fluss-server/src/main/java/org/apache/fluss/server/coordinator/CoordinatorRequestBatch.java
+  s_a01e5681fac2d8::t_513c7606cf0a56 323,726-727,746-758,764,775,789-800
+fluss-server/src/main/java/org/apache/fluss/server/metadata/TableMetadata.java
+  s_a01e5681fac2d8::t_f22bd64acc34cf 23-24,57-62,64-78,81,92-100,108-109,122-124,129
+fluss-server/src/main/java/org/apache/fluss/server/metadata/TabletServerMetadataCache.java
+  s_a01e5681fac2d8::t_3ff1209feddd8b 35-37,40,54,66-67,85-105,109,241,248-254,258-260,262-264,266-274,276-277,286-297,302-303,307,311-320,345-364,371-391,397,399-400,403-409,415-433,454-455,457,483-499,504-506,513-515,523-530,534,539-541,543-564,566-570,598,600-608,634,636,693-694,697,699,716-724,732,747,755-771,804-805,808-812,870-1011,1032-1105
+fluss-server/src/main/java/org/apache/fluss/server/replica/ReplicaManager.java
+  s_a01e5681fac2d8::t_9d647fefeb7367 655
+fluss-server/src/main/java/org/apache/fluss/server/utils/ServerRpcMessageUtils.java
+  s_a01e5681fac2d8::t_5ef34fecca42b5 697-699,782-785
+fluss-server/src/test/java/org/apache/fluss/server/metadata/TabletServerMetadataCacheTest.java
+  s_a01e5681fac2d8::t_2ee1c19e910692 39,65,73,111,348,350,356-361,405-411,653-662,665-667,671,673-696,698-733,737-755,757-781,783-784,788-826,828-830,833-869,871-880,882-899,902-932,935-965,970-1096,1098-1119,1121,1123-1181,1184-1185,1187,1189-1209,1211-1240,1627,1636-1637,1644-1652
+fluss-server/src/test/java/org/apache/fluss/server/utils/ServerRpcMessageUtilsTest.java
+  s_a01e5681fac2d8::t_63ae690af07636 26,102,110,135-180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e8e5df1b19cefb64c1335b559ebcf6dc231c5852",
+  "prompts": {},
+  "sessions": {
+    "s_a01e5681fac2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fcd-1804-7050-82ac-4fcb33e89c16",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
