@@ -1,21 +1,29 @@
 fluss-server/src/test/java/org/apache/fluss/server/metadata/TabletServerMetadataCacheTest.java
   s_ef9ef00a55c2a1::t_e867e708be829a 662,665-666,706,740
   s_cc96b5f9cb789a::t_b9ebc30ee8e89b 744
+  s_a01e5681fac2d8::t_2ee1c19e910692 665-666,706,709-710,740,749,752-753,1139-1146
 fluss-server/src/test/java/org/apache/fluss/server/tablet/TabletServiceTest.java
   s_a01e5681fac2d8::t_924bd336574359 201
   s_a01e5681fac2d8::t_a1f69e57a6f21b 201
+  s_a01e5681fac2d8::t_7b2b5fbbfe2b6a 201
 fluss-server/src/main/java/org/apache/fluss/server/tablet/consumer/group/ConsumerGroupManager.java
   s_a01e5681fac2d8::t_91a1aa031d0f5f 165-170,181-182,187,432-433,471
   s_a01e5681fac2d8::t_6dd7356ecb8df5 165-170,181-182,187,432-433,471
+  s_a01e5681fac2d8::t_7f9ba35a7108e7 165-170,181-182,187,432-433,471
 fluss-server/src/main/java/org/apache/fluss/server/tablet/TabletService.java
   s_a01e5681fac2d8::t_af9d2573a9b7b3 815,817
   s_a01e5681fac2d8::t_508cb4ab91d3c6 815,817
+  s_a01e5681fac2d8::t_e9a2f851969740 815,817
 fluss-server/src/main/java/org/apache/fluss/server/tablet/consumer/group/ConsumerOffsetSchema.java
   s_a01e5681fac2d8::t_5558da4bf218bd 116-117
   s_a01e5681fac2d8::t_bb90ad6f4ecdf5 116-117
+  s_a01e5681fac2d8::t_c2e0fefd321f7a 116-117
 fluss-server/src/test/java/org/apache/fluss/server/tablet/consumer/group/ConsumerGroupManagerTest.java
   s_a01e5681fac2d8::t_95d5c9fc1dfe23 114
   s_a01e5681fac2d8::t_f5eff287e72df1 114
+  s_a01e5681fac2d8::t_33b56a9ab226c8 114
+fluss-server/src/main/java/org/apache/fluss/server/metadata/TabletServerMetadataCache.java
+  s_a01e5681fac2d8::t_3ff1209feddd8b 34,578
 ---
 {
   "schema_version": "authorship/3.0.0",
