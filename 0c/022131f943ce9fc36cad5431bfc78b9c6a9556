@@ -1,0 +1,50 @@
+fluss-common/src/main/java/org/apache/fluss/config/ConfigOptions.java
+  s_a01e5681fac2d8::t_70d2fe5ba6e814 2033-2044
+fluss-common/src/main/java/org/apache/fluss/config/TableConfig.java
+  s_a01e5681fac2d8::t_99775d536efd9e 62-66
+fluss-common/src/test/java/org/apache/fluss/config/TableConfigTest.java
+  s_a01e5681fac2d8::t_4b347e0e32d04d 31-42
+fluss-server/src/main/java/org/apache/fluss/server/replica/Replica.java
+  s_a01e5681fac2d8::t_d851529933f96a 198,294,450,1953,2584,2599-2605
+fluss-server/src/main/java/org/apache/fluss/server/utils/TableDescriptorValidation.java
+  s_a01e5681fac2d8::t_5a87d898465140 133,529-546
+fluss-server/src/test/java/org/apache/fluss/server/replica/ReplicaTest.java
+  s_a01e5681fac2d8::t_c6bad94bc757da 23,32,45,73-75,85,88,105-106,138-207,1483-1521
+fluss-server/src/test/java/org/apache/fluss/server/replica/ReplicaTestBase.java
+  s_a01e5681fac2d8::t_58cd13e618074d 587-598,628
+fluss-server/src/test/java/org/apache/fluss/server/utils/TableDescriptorValidationTest.java
+  s_a01e5681fac2d8::t_747a1739785581 44,58-107
+website/docs/engine-flink/options.md
+  s_a01e5681fac2d8::t_056cb9bc4178aa 81
+fluss-common/src/main/java/org/apache/fluss/exception/NotEnoughReplicasAfterAppendException.java
+  s_a01e5681fac2d8::t_011eceef90802c 24-28
+fluss-common/src/main/java/org/apache/fluss/exception/NotEnoughReplicasException.java
+  s_a01e5681fac2d8::t_050b2922ad39b0 24-26
+fluss-server/src/test/java/org/apache/fluss/server/replica/TableMinInSyncReplicasITCase.java
+  s_a01e5681fac2d8::t_dad4d382660571 1-182
+website/docs/maintenance/operations/production-readiness.md
+  s_a01e5681fac2d8::t_067d4b9c32f0dd 29-54
+website/docs/maintenance/operations/upgrading.md
+  s_a01e5681fac2d8::t_97f7548e487f19 21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0c022131f943ce9fc36cad5431bfc78b9c6a9556",
+  "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  },
+  "sessions": {
+    "s_a01e5681fac2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fcd-1804-7050-82ac-4fcb33e89c16",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
