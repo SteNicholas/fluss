@@ -1,0 +1,67 @@
+fluss-server/src/test/java/org/apache/fluss/server/metadata/TabletServerMetadataCacheTest.java
+  s_ef9ef00a55c2a1::t_e867e708be829a 662,665-666,706,740
+  s_cc96b5f9cb789a::t_b9ebc30ee8e89b 744
+fluss-server/src/test/java/org/apache/fluss/server/tablet/TabletServiceTest.java
+  s_a01e5681fac2d8::t_924bd336574359 201
+fluss-server/src/main/java/org/apache/fluss/server/tablet/consumer/group/ConsumerGroupManager.java
+  s_a01e5681fac2d8::t_91a1aa031d0f5f 165-170,181-182,187,432-433,471
+fluss-server/src/main/java/org/apache/fluss/server/tablet/TabletService.java
+  s_a01e5681fac2d8::t_af9d2573a9b7b3 815,817
+fluss-server/src/main/java/org/apache/fluss/server/tablet/consumer/group/ConsumerOffsetSchema.java
+  s_a01e5681fac2d8::t_5558da4bf218bd 116-117
+fluss-server/src/test/java/org/apache/fluss/server/tablet/consumer/group/ConsumerGroupManagerTest.java
+  s_a01e5681fac2d8::t_95d5c9fc1dfe23 114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "136733dbd1192a5c8aaaeb0b8fa29f2f09e09e39",
+  "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  },
+  "sessions": {
+    "s_1eaca4535c03a4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ddb9-70f5-7c00-8858-abaf60b41a47",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_2a3d69b58f6988": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1dd9d-6729-7101-a72e-f8530fd45c5a",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_a01e5681fac2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fcd-1804-7050-82ac-4fcb33e89c16",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_cc96b5f9cb789a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1dd85-354f-7d20-a09e-0a42ba7882d9",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_ef9ef00a55c2a1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1dd65-7725-75d1-8f29-85c0aa983194",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
