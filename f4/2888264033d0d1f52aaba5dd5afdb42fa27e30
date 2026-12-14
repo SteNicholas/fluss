@@ -5,6 +5,7 @@ fluss-rust/crates/fluss/src/client/metadata.rs
   s_a01e5681fac2d8::t_6b1c84bf8ab80c 1415-1429
   s_a01e5681fac2d8::t_ece86280044e4e 357-378
   s_a01e5681fac2d8::t_3a9170c74b619c 357-378
+  s_a01e5681fac2d8::t_8ff89ddb0b8c0e 357-378
 fluss-rust/crates/fluss/src/client/write/sender.rs
   s_a01e5681fac2d8::t_a36c2cc3836358 27-30,66-94,382-384,451,456,466-469,476-516,576-703,894-902,905,907-951,1011,1027,1030-1031,1038,1049-1057,1059-1061,1078-1079,1085,1096-1101,1103,1112,1118-1119,1126-1128,1131,1134-1135,1250,1252-1254,1320,1330,1353,1802-1803,1824-1827,1845-1848,1901,2153-2154,2621,2623,3348-3349,3439-3440,3512-3513,3640-3641,3716-3717,4000
 fluss-rust/crates/fluss/src/client/write/accumulator.rs
@@ -14,10 +15,24 @@ fluss-rust/crates/fluss/src/client/write/accumulator.rs
   s_a01e5681fac2d8::t_c0fba1d194e4e4 4249-4251,4278-4280
   s_a01e5681fac2d8::t_d3cb63b1eaee9b 4282-4284,4294-4296
   s_a01e5681fac2d8::t_1180d13391b29b 4298-4300,4303-4305
+  s_c4d0e4d944c461::t_d7e34a16dc1123 29-30,275,287-289,314-316,365-378,448-457,477,484-487,493-496,516-522,527-530,537-550,581-589,608-610,619-624,651-656,668-670,693-697,739-740,743-756,759,770-772,781,784-785,791-805,808,826-827,852,1142,1147-1148,1153,1156,1162-1177,1184-1186,1442,1447-1450,1585-1673,1850-1859,1868-1890,2016-2018,2031-2036,2047,2052-2055,2070-2073,2081-2086
 fluss-rust/crates/fluss/src/cluster/cluster.rs
   s_a01e5681fac2d8::t_cb9acfb93fd888 135-161,834-852
 fluss-rust/crates/fluss/src/client/write/sender/tests/historical_partition.rs
   s_c4d0e4d944c461::t_bd6a20a15cdaa6 1-528,531,537,539-540,542-547,549-561,563-574,596,619,626,646-648,657-658,660-855,867,870,905-906,908-978,994,997,1017-1018,1020-1151
+  s_c4d0e4d944c461::t_c5468aa6d0f89c 1-528,531,537,539-540,542-547,549-561,563-574,596,619,626,646-648,657-658,660-855,867,870,905-906,908-978,994,997,1017-1018,1020-1151
+fluss-rust/website/docs/user-guide/cpp/example/partitioned-tables.md
+  s_c4d0e4d944c461::t_d68a6dbd9e4cf2 39
+fluss-rust/website/docs/user-guide/python/example/partitioned-tables.md
+  s_c4d0e4d944c461::t_81aa2c26f41fd0 13
+fluss-rust/website/docs/user-guide/rust/example/partitioned-tables.md
+  s_c4d0e4d944c461::t_a55ca6096c06b7 41
+website/docs/apis/cpp/example/partitioned-tables.md
+  s_c4d0e4d944c461::t_e9224a6a7cffb6 39
+website/docs/apis/python/example/partitioned-tables.md
+  s_c4d0e4d944c461::t_0f93091ba16b66 13
+website/docs/apis/rust/example/partitioned-tables.md
+  s_c4d0e4d944c461::t_b00614a6c67f40 41
 ---
 {
   "schema_version": "authorship/3.0.0",
