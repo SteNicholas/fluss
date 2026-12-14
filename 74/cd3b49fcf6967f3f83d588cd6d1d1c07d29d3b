@@ -10,6 +10,7 @@ fluss-rust/crates/fluss/src/client/metadata.rs
   s_a01e5681fac2d8::t_d8cf2a0c28c283 357-378
   s_a01e5681fac2d8::t_6b1c84bf8ab80c 1415-1429
   s_a01e5681fac2d8::t_ece86280044e4e 357-378
+  s_a01e5681fac2d8::t_3a9170c74b619c 357-378
 fluss-rust/website/docs/user-guide/cpp/example/partitioned-tables.md
   s_ddcb42cf3f9a23::t_d6b4ffbdb60ad1 39-41,39-40
 website/docs/apis/cpp/error-handling.md
