@@ -1,0 +1,53 @@
+fluss-server/src/main/java/org/apache/fluss/server/kv/RemoteLogFetcher.java
+  s_a01e5681fac2d8::t_c9804be21c652c 284-286
+fluss-server/src/main/java/org/apache/fluss/server/log/remote/DefaultRemoteLogStorage.java
+  s_a01e5681fac2d8::t_5828b2e4b1a7bf 79-82,87-89,94,121-124,131,135-136,149,160,163-171,174,186,188-189,192,234-235,237,253,255,266-268,270,326-330
+fluss-server/src/main/java/org/apache/fluss/server/log/remote/LogTieringTask.java
+  s_a01e5681fac2d8::t_4449db0d1b26cc 313,359,543
+fluss-server/src/main/java/org/apache/fluss/server/log/remote/RemoteLogIndexCache.java
+  s_a01e5681fac2d8::t_6894c9e14a6294 185-186,190,201,205,210,232,236,247,273
+fluss-server/src/main/java/org/apache/fluss/server/log/remote/RemoteLogManager.java
+  s_a01e5681fac2d8::t_0244742e533bc2 152-153,241,249,272,312,316
+fluss-server/src/main/java/org/apache/fluss/server/log/remote/RemoteLogStorage.java
+  s_a01e5681fac2d8::t_f099e5868260c2 81,87-89,101,105,111,118,125,130,158,164,171,175
+fluss-server/src/main/java/org/apache/fluss/server/log/remote/RemoteLogTablet.java
+  s_a01e5681fac2d8::t_a16c6766765280 94,99-102,300-301
+fluss-server/src/main/java/org/apache/fluss/server/replica/Replica.java
+  s_a01e5681fac2d8::t_df2bc51ce384dd 493-498
+fluss-server/src/main/java/org/apache/fluss/server/replica/ReplicaManager.java
+  s_a01e5681fac2d8::t_0b61a428d9ee86 2078
+fluss-server/src/main/java/org/apache/fluss/server/replica/fetcher/ReplicaFetcherThread.java
+  s_a01e5681fac2d8::t_fb5e3b8a2a203c 647,675,683-686
+fluss-server/src/test/java/org/apache/fluss/server/kv/RemoteLogFetcherTest.java
+  s_a01e5681fac2d8::t_90b390cbacf7c7 229-231,261,269,1189-1192
+fluss-server/src/test/java/org/apache/fluss/server/log/remote/DefaultRemoteLogStorageTest.java
+  s_a01e5681fac2d8::t_ac7f80925342c1 24,32,39,100,121,158,190-191,194,199,204-252
+fluss-server/src/test/java/org/apache/fluss/server/log/remote/RemoteLogITCase.java
+  s_a01e5681fac2d8::t_141add6eb11fd5 190
+fluss-server/src/test/java/org/apache/fluss/server/log/remote/RemoteLogIndexCacheTest.java
+  s_a01e5681fac2d8::t_188d8b94a2315b 20,61,65,90,95,99,107,111,115,119,127,130,147,153,164,168,172,180,186,203,208,211,215,224,235,239,243,255,259-260,277,280,297,301-302,322,325
+fluss-server/src/test/java/org/apache/fluss/server/log/remote/RemoteLogManagerTest.java
+  s_a01e5681fac2d8::t_106acb305d8a3a 988-989
+fluss-server/src/test/java/org/apache/fluss/server/log/remote/RemoteLogTestBase.java
+  s_a01e5681fac2d8::t_59d0359c2ecdaa 23,131,139-146
+fluss-server/src/test/java/org/apache/fluss/server/log/remote/TestingRemoteLogStorage.java
+  s_a01e5681fac2d8::t_07f1925b9dd294 108-110,117,122-123,127,131,174
+fluss-server/src/test/java/org/apache/fluss/server/replica/fetcher/ReplicaFetcherThreadTest.java
+  s_a01e5681fac2d8::t_5d4c2a333acc96 657,660,664-665,668-670
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dd248463db64278c618b658442c997deac992858",
+  "prompts": {},
+  "sessions": {
+    "s_a01e5681fac2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fcd-1804-7050-82ac-4fcb33e89c16",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
