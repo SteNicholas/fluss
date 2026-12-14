@@ -170,6 +170,14 @@ fluss-client/src/main/java/org/apache/fluss/client/table/scanner/log/LogScanner.
         "model": "gpt-6.2-sol"
       },
       "human_author": "子懿 <ziyi.jxf@antgroup.com>"
+    },
+    "s_a01e5681fac2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fcd-1804-7050-82ac-4fcb33e89c16",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
     }
   }
 }
