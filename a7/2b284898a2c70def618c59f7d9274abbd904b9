@@ -1,0 +1,51 @@
+fluss-rust/crates/fluss/src/client/metadata.rs
+  s_a01e5681fac2d8::t_80169f15f0ea91 357-378,1415-1429
+fluss-rust/crates/fluss/src/client/write/accumulator.rs
+  s_c4d0e4d944c461::t_2cf6c607ffa372 29-30,199-221,226-227,248-254,283-287,291-300,320,332-334,359,408-421,431-438,455-461,463-472,483,491-590,598-601,604,607,611-618,634,639,646-648,654-658,665-671,684-690,695-699,706-719,750,769,778-783,810-815,827,837-861,875-877,919-920,923-936,939,950-952,961,964-965,971-987,990,1008-1009,1034,1048-1075,1105-1109,1146,1345,1347-1349,1355-1359,1362-1365,1367-1368,1373,1376-1380,1384,1387-1418,1425-1427,1464-1466,1468-1474,1476,1481-1483,1543-1558,1560-1561,1694-1706,1711,1751-1758,1849-1853,1857-1859,1861-1862,1864-2097,2165,2198-2199,2201-2216,2220-2259,2278-2282,2285,2305,2393-2395,2401-2600,2608,2619,2624,2639,2647-2658,2984-2991,4756-5691
+fluss-rust/crates/fluss/src/client/write/sender/tests/historical_partition.rs
+  s_c4d0e4d944c461::t_af1577b4156685 1-2138
+fluss-rust/website/docs/user-guide/cpp/error-handling.md
+  s_ddcb42cf3f9a23::t_7e56f368bbfc8a 205,262
+fluss-rust/website/docs/user-guide/python/error-handling.md
+  s_ddcb42cf3f9a23::t_5a7f7528c0f3f1 133
+fluss-rust/website/docs/user-guide/rust/error-handling.md
+  s_ddcb42cf3f9a23::t_8311a1541b441e 172
+website/docs/apis/cpp/error-handling.md
+  s_ddcb42cf3f9a23::t_0312193da39151 145,182,239
+website/docs/apis/python/error-handling.md
+  s_ddcb42cf3f9a23::t_7cf4dea7f1598d 97,130
+website/docs/apis/rust/error-handling.md
+  s_ddcb42cf3f9a23::t_a66965d0cce237 121,169
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a72b284898a2c70def618c59f7d9274abbd904b9",
+  "prompts": {},
+  "sessions": {
+    "s_a01e5681fac2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fcd-1804-7050-82ac-4fcb33e89c16",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_ddcb42cf3f9a23": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27018-36fc-7c50-aaa1-f9da46bc8ae3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
