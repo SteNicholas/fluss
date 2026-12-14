@@ -1,31 +1,31 @@
 fluss-rpc/src/main/proto/FlussApi.proto
-  s_a01e5681fac2d8::t_851347b8a6db70 506,521-524,532-533
+  s_a01e5681fac2d8::t_e2138abc5f2edf 506,521-524,532-533
 fluss-rust/crates/fluss/src/proto/fluss.rs
-  s_a01e5681fac2d8::t_ab04798df87094 653,671-674,683-684
+  s_a01e5681fac2d8::t_8a57f35b2ffbd8 653,671-674,683-684
 fluss-server/src/main/java/org/apache/fluss/server/tablet/TabletService.java
-  s_a01e5681fac2d8::t_af9d2573a9b7b3 23,145,162,168,822-825,827-830,836-838,840-842,864-866,868-869,917-929,935-945,951-979
+  s_a01e5681fac2d8::t_508cb4ab91d3c6 23,145,162,168,822-825,827-830,836-838,840-842,864-866,868-869,917-929,935-945,951-979
 fluss-server/src/main/java/org/apache/fluss/server/utils/ServerRpcMessageUtils.java
-  s_a01e5681fac2d8::t_58848fd6675d3b 81-83,102,131-135,157,1514-1599
+  s_a01e5681fac2d8::t_3c9682a6f8110c 81-83,102,131-135,157,1514-1599
 fluss-server/src/test/java/org/apache/fluss/server/tablet/TabletServiceTest.java
-  s_a01e5681fac2d8::t_924bd336574359 115,132,138,231,239,241
+  s_a01e5681fac2d8::t_a1f69e57a6f21b 115,132,138,231,239,241
 fluss-server/src/test/java/org/apache/fluss/server/utils/ServerRpcMessageUtilsTest.java
-  s_a01e5681fac2d8::t_d8f60137b99e09 39-41,47,55-57,62,255-333
+  s_a01e5681fac2d8::t_b92a08882e199f 39-41,47,55-57,62,255-333
 fluss-rpc/src/main/java/org/apache/fluss/rpc/gateway/TabletServerGateway.java
-  s_a01e5681fac2d8::t_d15019934c87b6 215-218,226-228,234-241
+  s_a01e5681fac2d8::t_627667174cd50f 215-218,226-228,234-241
 fluss-server/src/main/java/org/apache/fluss/server/tablet/consumer/group/ConsumerGroupManager.java
-  s_a01e5681fac2d8::t_91a1aa031d0f5f 86-87,162,172,179-194,398-401,423-426,430-462,543-681,707,709-715,721,732-739
+  s_a01e5681fac2d8::t_6dd7356ecb8df5 86-87,162,172,179-194,398-401,423-426,430-462,543-681,707,709-715,721,732-739
 fluss-server/src/main/java/org/apache/fluss/server/tablet/consumer/group/ConsumerOffsetSchema.java
-  s_a01e5681fac2d8::t_5558da4bf218bd 64-69,86-91,176-199,212
+  s_a01e5681fac2d8::t_bb90ad6f4ecdf5 64-69,86-91,176-199,212
 fluss-server/src/test/java/org/apache/fluss/server/tablet/consumer/group/ConsumerGroupManagementAuthorizationITCase.java
-  s_a01e5681fac2d8::t_7ed4526b07e919 1-493
+  s_a01e5681fac2d8::t_1d95cbce040a3b 1-493
 fluss-server/src/test/java/org/apache/fluss/server/tablet/consumer/group/ConsumerGroupManagerFetchTest.java
-  s_a01e5681fac2d8::t_31d82c29bef482 129
+  s_a01e5681fac2d8::t_d9c420312a9aea 129
 fluss-server/src/test/java/org/apache/fluss/server/tablet/consumer/group/ConsumerGroupManagerTest.java
-  s_a01e5681fac2d8::t_95d5c9fc1dfe23 20,28,30,44,58,61,69,76,79,93,127-150,261-280,309-336
+  s_a01e5681fac2d8::t_f5eff287e72df1 20,28,30,44,58,61,69,76,79,93,127-150,261-280,309-336
 fluss-server/src/test/java/org/apache/fluss/server/tablet/consumer/group/ConsumerOffsetSchemaTest.java
-  s_a01e5681fac2d8::t_480836ee748c12 70-84,90,111,122,137,148,161,228,256,304
+  s_a01e5681fac2d8::t_e53d674121c4cf 70-84,90,111,122,137,148,161,228,256,304
 website/docs/security/authorization.md
-  s_a01e5681fac2d8::t_daa58964c556d4 129-131
+  s_a01e5681fac2d8::t_ca23be529be1d0 129-131
 ---
 {
   "schema_version": "authorship/3.0.0",
