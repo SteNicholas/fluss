@@ -1,0 +1,78 @@
+fluss-rust/crates/fluss/src/cluster/cluster.rs
+  s_a01e5681fac2d8::t_8a03e7e4150551 101
+  s_a01e5681fac2d8::t_fbf06cbbe90078 94-95
+  s_a01e5681fac2d8::t_d2bd4c606beb59 97-99
+  s_a01e5681fac2d8::t_cb9acfb93fd888 96,100,147-184,291,304,835-838,862-888
+fluss-rust/website/docs/user-guide/rust/error-handling.md
+  s_ddcb42cf3f9a23::t_0d3b74c46f30c9 172
+website/docs/apis/python/example/partitioned-tables.md
+  s_ddcb42cf3f9a23::t_f8769dc20026cc 13-15
+fluss-rust/website/docs/user-guide/rust/example/partitioned-tables.md
+  s_ddcb42cf3f9a23::t_fb7101dfa2df9d 41-43
+fluss-rust/website/docs/user-guide/python/error-handling.md
+  s_ddcb42cf3f9a23::t_587583305dbcd3 133
+website/docs/apis/python/error-handling.md
+  s_ddcb42cf3f9a23::t_2b5dce6af18262 97,130
+website/docs/apis/cpp/example/partitioned-tables.md
+  s_ddcb42cf3f9a23::t_9b71b4e2678cde 39-41
+fluss-rust/website/docs/user-guide/cpp/example/partitioned-tables.md
+  s_ddcb42cf3f9a23::t_d6b4ffbdb60ad1 39-41
+fluss-rust/crates/fluss/src/client/metadata.rs
+  s_a01e5681fac2d8::t_d8cf2a0c28c283 357-378
+  s_a01e5681fac2d8::t_6b1c84bf8ab80c 1415-1429
+fluss-rust/crates/fluss/src/client/write/accumulator.rs
+  s_a01e5681fac2d8::t_0df1fe054b719b 29-30,199-221,226-227,248-254,283-287,291-300,320,332-334,359,408-421,431-438,455-461,463-472,491-590,608-618,638,645-647,653-657,664-670,683-689,694-698,705-718,749,768,777-782,809-814,826,836-860,874-876,918-919,922-935,938,949-951,960,963-964,970-986,989,1007-1008,1033,1047-1074,1104-1108,1145,1344,1346-1348,1354-1358,1361-1364,1366-1367,1372,1375-1379,1383,1386-1417,1424-1426,1463-1465,1467-1473,1475,1480-1482,1542-1557,1559-1560,1693-1705,1710,1750-1757,1848-2018,2070,2072-2079,2164,2197-2198,2200-2215,2219-2258,2277-2281,2284,2304,2392-2394,2400-2599,2607,2618,2623,2638,2646-2653,2657,2990,4774,4856,4891,4964,5650
+  s_a01e5681fac2d8::t_88642a196349c9 4757-4759
+  s_a01e5681fac2d8::t_6f5732ec81f8ee 4760-4762
+  s_a01e5681fac2d8::t_c0fba1d194e4e4 4766,4857-4890
+  s_a01e5681fac2d8::t_44540a17e23cf6 4767
+  s_a01e5681fac2d8::t_f6da9093b5722c 4763-4765
+  s_a01e5681fac2d8::t_3f38a9d08083e5 4963
+  s_a01e5681fac2d8::t_e71dfb21f08924 2983
+  s_a01e5681fac2d8::t_c1d34daca4274e 4755-4756
+  s_a01e5681fac2d8::t_26f3678fea67a3 4771-4773
+  s_a01e5681fac2d8::t_81412feb8fe37c 2985-2989
+  s_a01e5681fac2d8::t_8b11cc066bf272 2654-2656
+  s_a01e5681fac2d8::t_622d38633c852f 2984,4775-4855
+  s_a01e5681fac2d8::t_ab09b26269c4a2 4768-4770
+  s_a01e5681fac2d8::t_d3cb63b1eaee9b 4892-4962
+  s_a01e5681fac2d8::t_1180d13391b29b 4965-5649
+website/docs/apis/rust/example/partitioned-tables.md
+  s_ddcb42cf3f9a23::t_029ccd2b11ce1c 41-43
+website/docs/apis/cpp/error-handling.md
+  s_ddcb42cf3f9a23::t_9997c74c5384ea 145,182,239
+fluss-rust/website/docs/user-guide/cpp/error-handling.md
+  s_ddcb42cf3f9a23::t_5213578aecbd96 205,262
+fluss-rust/website/docs/user-guide/python/example/partitioned-tables.md
+  s_ddcb42cf3f9a23::t_37244b7dd9a99e 13-15
+fluss-rust/crates/fluss/src/metadata/table.rs
+  s_a01e5681fac2d8::t_b01631fbed4a57 1193,1213-1215,1248-1251,1263-1627,1681-1695,2308-2636
+website/docs/apis/rust/error-handling.md
+  s_ddcb42cf3f9a23::t_587b5c5cddea99 121,169
+fluss-rust/crates/fluss/src/client/write/sender.rs
+  s_a01e5681fac2d8::t_a36c2cc3836358 27-30,66-94,166-170,176,245,274,387-389,442-452,464,469,479-482,489-530,590-736,821-824,918-920,930-936,939,941-985,1045,1061-1062,1065-1068,1070-1072,1081-1082,1084-1086,1100-1115,1119,1124,1136-1138,1140-1143,1149-1165,1167,1169,1172-1204,1207-1211,1214-1236,1295,1299,1303,1310-1340,1367,1374-1399,1402,1404-1406,1441,1443-1444,1474,1482,1484,1497,1508,1557,1721-1731,1968-1969,1990-1993,2011-2014,2067,2319,2333,2339,2341-2344,2346-2351,2353-2367,2789,2801,3514,3525,3599,3610,3666,3677,3788,3799,3858,3869,4136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1f8a8805f61d0012750444d67e2c1c7eaf9ce8f4",
+  "prompts": {},
+  "sessions": {
+    "s_a01e5681fac2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fcd-1804-7050-82ac-4fcb33e89c16",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_ddcb42cf3f9a23": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27018-36fc-7c50-aaa1-f9da46bc8ae3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
