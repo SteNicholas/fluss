@@ -26,6 +26,7 @@ fluss-rust/website/docs/user-guide/rust/error-handling.md
   s_06d0a7e0886193::t_2e5786e186678f 227-228
   s_06d0a7e0886193::t_4c56d3c775284e 216-217,222,232,235-252
   s_ddcb42cf3f9a23::t_9b6c4b78ac52a8 253-255
+  s_ddcb42cf3f9a23::t_6b5cd476ab6c26 253-255
 fluss-common/src/test/java/org/apache/fluss/exception/LogDecodeExceptionTest.java
   s_06d0a7e0886193::t_4c56d3c775284e 1-60
 fluss-server/src/main/java/org/apache/fluss/server/replica/fetcher/ReplicaFetcherThread.java
@@ -51,6 +52,7 @@ fluss-rust/crates/fluss/src/record/log_record_batch.rs
   s_06d0a7e0886193::t_4c56d3c775284e 592,599-600,786,853-854
   s_06d0a7e0886193::t_cf8b53c830b978 593-598
   s_a01e5681fac2d8::t_3c4cd6a4c5c73f 600
+  s_a01e5681fac2d8::t_4aa2ca96db1a86 600
 fluss-rust/crates/fluss/src/client/table/read_context_resolver.rs
   s_06d0a7e0886193::t_7b30abfbd4609f 105-109
   s_06d0a7e0886193::t_d49c64e3c6c894 136
@@ -78,6 +80,7 @@ fluss-client/src/test/java/org/apache/fluss/client/table/scanner/log/DefaultComp
   s_06d0a7e0886193::t_2e02b80e6bd719 21,74,264,268,272,309,738,777-779
   s_06d0a7e0886193::t_1dcc9bca3e3537 368-370,374-396
   s_a01e5681fac2d8::t_ea6181abcc238d 140,447
+  s_a01e5681fac2d8::t_47d6cc7d8a21d0 140,447
 fluss-client/src/main/java/org/apache/fluss/client/table/scanner/log/AbstractLogFetchCollector.java
   s_92010dbea65881::t_2dcbb834ed2787 260,263
 fluss-common/src/main/java/org/apache/fluss/record/FileLogInputStream.java
@@ -89,6 +92,7 @@ fluss-common/src/test/java/org/apache/fluss/record/FileLogInputStreamTest.java
   s_06d0a7e0886193::t_ee88eb38619d9c 22,44,53-54,58-59,78-91,337
   s_06d0a7e0886193::t_bbf5900f201d45 338
   s_a01e5681fac2d8::t_122979b3de287b 92
+  s_a01e5681fac2d8::t_f219e0263885f5 92
 fluss-rust/crates/fluss/src/client/table/scanner.rs
   s_06d0a7e0886193::t_242724f7cb3588 3416-3420,3424-3434,3448-3449,3469-3476,3478-3481,3483
   s_4ad49740514d60::t_d8ef77a0178e4a 3458
@@ -128,6 +132,7 @@ fluss-client/src/test/java/org/apache/fluss/client/table/scanner/log/RemoteCompl
   s_e162008baeb836::t_29563cfc1d6f4e 220-227,234-235
   s_06d0a7e0886193::t_1c59d74115d1c0 58,69,256,292-323
   s_a01e5681fac2d8::t_02216facc3ab82 324-325
+  s_a01e5681fac2d8::t_fb9f81987b9925 324-325
 fluss-client/src/main/java/org/apache/fluss/client/table/scanner/log/LogScanner.java
   s_e162008baeb836::t_21cf4e7c5b0d1e 70-71
 fluss-client/src/main/java/org/apache/fluss/client/table/scanner/log/CompletedFetch.java
@@ -192,6 +197,7 @@ fluss-rust/crates/fluss/src/client/table/log_fetch_buffer.rs
   s_06d0a7e0886193::t_d9b0ca9a3884dc 744
   s_7abd7af80cfd47::t_2ee3fc9df3d65a 1271
   s_a01e5681fac2d8::t_28a5afd0025db9 772
+  s_a01e5681fac2d8::t_0d4944343482fc 772
 fluss-common/src/main/java/org/apache/fluss/exception/LogDecodeException.java
   s_06d0a7e0886193::t_a1fcd409a3903a 76-77
   s_06d0a7e0886193::t_4c56d3c775284e 1-29,31,35-44,46-55,57-75,78-82,84-87
@@ -227,6 +233,7 @@ website/docs/apis/rust/error-handling.md
   s_7abd7af80cfd47::t_4a16ea21ba7fc8 250-252
   s_06d0a7e0886193::t_60e5dd14b4f1cd 221
   s_ddcb42cf3f9a23::t_0bbe8ef9245810 250-252
+  s_ddcb42cf3f9a23::t_6c21cf47dbc3b8 250-252
 ---
 {
   "schema_version": "authorship/3.0.0",
