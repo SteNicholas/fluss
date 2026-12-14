@@ -1,0 +1,73 @@
+fluss-client/src/main/java/org/apache/fluss/client/table/scanner/log/CompletedFetch.java
+  s_06d0a7e0886193::t_ec5e37f6e7487d 133
+fluss-rust/crates/fluss/src/client/table/log_fetch_buffer.rs
+  s_06d0a7e0886193::t_cf8b53c830b978 706
+  s_06d0a7e0886193::t_2f3104db6e6494 1228
+  s_4ad49740514d60::t_18b4325b2dbf61 698
+  s_06d0a7e0886193::t_5a08e9216e7b12 697
+  s_06d0a7e0886193::t_4c56d3c775284e 633
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0b925c8741a41432e29a381ff1bca36881c6f3f6",
+  "prompts": {},
+  "sessions": {
+    "s_01017657914bc9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b38-8840-7271-843e-54ad6650bdf9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_06d0a7e0886193": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20959-b1db-7613-856f-1f3bfef5ac35",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_4ad49740514d60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b0a-ff54-7440-9d7b-8e9843cceec3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_59fd8e440439b7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22ac3-65ca-7d53-9f4d-12fa08d0ffac",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_7abd7af80cfd47": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2095a-a1dc-77c1-ae6f-c3ce6384bfc0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
+    },
+    "s_92010dbea65881": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b0a-b192-78a2-8831-fbe30d591f82",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_e162008baeb836": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a86-407f-78b3-a725-3b967ccc5d3e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}
