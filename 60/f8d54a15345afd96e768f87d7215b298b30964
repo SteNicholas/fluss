@@ -1,0 +1,19 @@
+fluss-flink/fluss-flink-1.18/pom.xml
+  s_a01e5681fac2d8::t_8cb0e0aae65f59 246-247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "60f8d54a15345afd96e768f87d7215b298b30964",
+  "prompts": {},
+  "sessions": {
+    "s_a01e5681fac2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fcd-1804-7050-82ac-4fcb33e89c16",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
