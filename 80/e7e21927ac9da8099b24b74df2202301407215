@@ -1,5 +1,6 @@
 fluss-rust/crates/fluss/src/test_utils.rs
   s_06d0a7e0886193::t_4c56d3c775284e 36-38,291-315,291-304,305-313,314-315,319-323,319-321,322-323
+  s_a01e5681fac2d8::t_75ff5d26f1a601 36-38,291-304,305-313,314-315,319-321,322-323
 fluss-common/src/main/java/org/apache/fluss/record/LogRecordReadContext.java
   s_06d0a7e0886193::t_ec5e37f6e7487d 341-345,349-352
   s_06d0a7e0886193::t_a1fcd409a3903a 340
@@ -14,6 +15,7 @@ fluss-rust/crates/fluss/src/record/log_record_batch.rs
   s_06d0a7e0886193::t_addff602a1a630 415-418,423-427
   s_e162008baeb836::t_21cf4e7c5b0d1e 591
   s_06d0a7e0886193::t_2fa68137f405c1 787
+  s_a01e5681fac2d8::t_4eedcf89951701 592,599-600,853-854
 fluss-client/src/main/java/org/apache/fluss/client/table/scanner/log/AbstractLogFetchCollector.java
   s_92010dbea65881::t_2dcbb834ed2787 260,263
 fluss-client/src/main/java/org/apache/fluss/client/table/scanner/log/MultiTableLogScanner.java
@@ -26,6 +28,7 @@ fluss-common/src/main/java/org/apache/fluss/exception/LogDecodeException.java
   s_06d0a7e0886193::t_a1fcd409a3903a 75-76
   s_59fd8e440439b7::t_095849a8ee414d 82
   s_01017657914bc9::t_d29a2e95ff3d59 30,54
+  s_a01e5681fac2d8::t_cc2deffecc85c8 1-29,31,35-44,46-53,56-74,77-81,83-86
 fluss-rust/crates/fluss/src/error.rs
   s_06d0a7e0886193::t_d5698a025440fa 152
   s_06d0a7e0886193::t_4c56d3c775284e 21,24,139,141,146-148,151,154-156
@@ -34,6 +37,7 @@ fluss-rust/crates/fluss/src/error.rs
   s_92010dbea65881::t_4b25de9b834340 142-144
   s_01017657914bc9::t_d29a2e95ff3d59 140
   s_e162008baeb836::t_b63491a8df5aab 145
+  s_a01e5681fac2d8::t_b3db321977e963 21,24,139,141,146-148,151,154-156
 fluss-server/src/main/java/org/apache/fluss/server/log/LogTablet.java
   s_e162008baeb836::t_34b3140a618204 24,1311-1319
 fluss-common/src/main/java/org/apache/fluss/record/FileLogInputStream.java
@@ -82,6 +86,7 @@ fluss-client/src/main/java/org/apache/fluss/client/table/scanner/log/CompletedFe
   s_01017657914bc9::t_18af7546badcc4 47,435-438
   s_92010dbea65881::t_0ff39c3016b1ad 279-280
   s_06d0a7e0886193::t_cc890a18562fc3 124,585
+  s_a01e5681fac2d8::t_f1bef71b24768a 22,25,53,56,535,549,554-562,564-566,578,579-583,586-589
 fluss-server/src/test/java/org/apache/fluss/server/replica/fetcher/ReplicaFetcherThreadTest.java
   s_e162008baeb836::t_4196a28d2ad6f1 270-271
   s_e162008baeb836::t_3bde4c42b3252e 287-288
@@ -104,6 +109,7 @@ fluss-client/src/test/java/org/apache/fluss/client/table/scanner/log/RemoteCompl
   s_7abd7af80cfd47::t_a3727ea1add87e 260
   s_01017657914bc9::t_bbd9d961de1347 51,56,295-296,304-306,308-311,314-319,325-330
   s_06d0a7e0886193::t_4c56d3c775284e 23,193-199
+  s_a01e5681fac2d8::t_5d11e390443088 23,193-199
 fluss-rust/website/docs/user-guide/rust/upgrade-notes.md
   s_e162008baeb836::t_9afcdffbc67987 10-11
   s_e162008baeb836::t_75ddef3937af20 1-9,12-18
@@ -114,6 +120,7 @@ fluss-common/src/test/java/org/apache/fluss/record/FileLogInputStreamTest.java
   s_59fd8e440439b7::t_e1e6e163f7a2a2 283-284,291,314,335-336
 fluss-common/src/test/java/org/apache/fluss/exception/LogDecodeExceptionTest.java
   s_06d0a7e0886193::t_4c56d3c775284e 1-60,1-31,32-60
+  s_a01e5681fac2d8::t_803b32e18a524d 1-31,32-60
 website/docs/apis/rust/error-handling.md
   s_4ad49740514d60::t_6fb769f9fb4def 223
   s_7abd7af80cfd47::t_4a16ea21ba7fc8 245-247
@@ -123,6 +130,7 @@ website/docs/apis/rust/error-handling.md
   s_01017657914bc9::t_b39159f231f768 222
   s_92010dbea65881::t_1986287ad2daf1 224-226
   s_92010dbea65881::t_4b25de9b834340 214-216
+  s_ddcb42cf3f9a23::t_49b9c52c9ccbaa 212-213,218,226-247
 fluss-rust/crates/fluss/src/client/table/scanner.rs
   s_06d0a7e0886193::t_219afa1a00f9c1 3483
   s_92010dbea65881::t_5580046c1b2fdd 3572
@@ -144,6 +152,7 @@ fluss-rust/crates/fluss/src/client/table/scanner.rs
   s_4ad49740514d60::t_b78feb7570f70e 3507-3508
   s_4ad49740514d60::t_d8ef77a0178e4a 3499,3512,3646
   s_92010dbea65881::t_4b25de9b834340 3573-3577
+  s_a01e5681fac2d8::t_1a46175caa3839 3047-3049,3050-3054,3060-3068
 fluss-rust/crates/fluss/src/client/table/log_fetch_buffer.rs
   s_06d0a7e0886193::t_acbf5a0f214bd3 1364,1370-1376,1412-1413
   s_06d0a7e0886193::t_114077e3f1bc15 1462-1469,1473-1480,1482-1484,1486-1490,1496-1506,1508,1510,1514-1519
@@ -187,6 +196,7 @@ fluss-rust/crates/fluss/src/client/table/log_fetch_buffer.rs
   s_e162008baeb836::t_34b3140a618204 1308,1429,1507,1509,1645,1655,1657,1659
   s_06d0a7e0886193::t_4f5fe2da8d3238 1495
   s_92010dbea65881::t_0190ce10c597dd 433,463,475,505,536,747,791,1211,1231
+  s_a01e5681fac2d8::t_49a826a59887c2 406-407,410,414-416,418,422-425,609-610,612,665-672,674,676,678-681,685,686-687,711-712,914,958,960-961,974,995,1261-1262,1324-1335,1346-1356,1357-1361,1366-1368,1377-1378,1381-1383,1385-1387,1389,1392,1393-1394,1395-1396,1399,1400,1402-1403,1419,1420,1424-1425,1427-1428,1430-1433,1435,1437-1439,1517,1555,1560-1565,1609-1611
 fluss-client/src/test/java/org/apache/fluss/client/table/scanner/log/DefaultCompletedFetchTest.java
   s_06d0a7e0886193::t_aea64bc3e34515 142
   s_06d0a7e0886193::t_57d201ac82f000 895-896
@@ -218,6 +228,7 @@ fluss-client/src/test/java/org/apache/fluss/client/table/scanner/log/DefaultComp
   s_06d0a7e0886193::t_a444be91de878c 23,53,106-109,131-140,303-307,310,336-341,370-377,381-457,764-781
   s_7abd7af80cfd47::t_9731c4a6541ce2 323
   s_01017657914bc9::t_3a01a8204a31a6 264,269,308,805,813-816
+  s_a01e5681fac2d8::t_7c5dde44f303fd 22,24,31,51,63-64,74,79-80,83-88,90,102,109,236,270-272,279-280,302,311-314,318,322,326-331,333-334,344-348,349-367,369,482,494-495,755-763,771,782-783,795-796,797,798,799,804,806-808,811-812,818-821,827,831,835-836,840,861-862,863-875,876-887,893,906,910-911
 fluss-rust/website/docs/user-guide/rust/error-handling.md
   s_e162008baeb836::t_b63491a8df5aab 58,221
   s_01017657914bc9::t_b39159f231f768 226
@@ -226,6 +237,7 @@ fluss-rust/website/docs/user-guide/rust/error-handling.md
   s_06d0a7e0886193::t_3bb0af7f5fdf63 223
   s_59fd8e440439b7::t_8a22e7c4863f03 228-229
   s_7abd7af80cfd47::t_81b591d7f84cbe 248-250
+  s_ddcb42cf3f9a23::t_494c3670e880db 216-217,222,229-250
 fluss-common/src/main/java/org/apache/fluss/utils/ArrowUtils.java
   s_e162008baeb836::t_34b3140a618204 22,256
 fluss-client/src/test/java/org/apache/fluss/client/table/scanner/log/LogScannerImplTest.java
@@ -241,6 +253,7 @@ fluss-client/src/test/java/org/apache/fluss/client/table/scanner/log/LogScannerI
   s_06d0a7e0886193::t_4c56d3c775284e 1-28,1-27,28,30-38,30-39,41-68,41-48,49-52,53-59,60-68,71-77,71,72-77,91,95-96,102-113,115-118,127-128,128,143,154-156,158,167-192,167-168,169-192,194-197,199-200,199-203,218-226,221-228,233,239-259,241-259,261-269
   s_92010dbea65881::t_094405d98d923f 78,90,119,122-127,227-232
   s_e162008baeb836::t_dd212d58132d80 97-101,114,134-135
+  s_a01e5681fac2d8::t_143885960644e8 1-27,28,30-39,41-48,49-52,53-59,60-68,71,72-77,91,95-96,102-113,115-118,127-128,154-156,158,167-168,169-192,194-197,199-203,221-228,241-259,261-269
 fluss-common/src/main/java/org/apache/fluss/record/DefaultLogRecordBatch.java
   s_e162008baeb836::t_b63491a8df5aab 156-157,162,166-168,171,173
   s_59fd8e440439b7::t_41fa3d89146707 243-245
@@ -251,6 +264,7 @@ website/docs/apis/java/index.md
   s_92010dbea65881::t_4b25de9b834340 404-406
   s_06d0a7e0886193::t_3bb0af7f5fdf63 409
   s_01017657914bc9::t_b39159f231f768 412-413
+  s_a01e5681fac2d8::t_3c2419ca0fa587 402-403,414-419,421,422-430
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -306,6 +320,14 @@ website/docs/apis/java/index.md
       },
       "human_author": null
     },
+    "s_a01e5681fac2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fcd-1804-7050-82ac-4fcb33e89c16",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
     "s_a407dda5fcc927": {
       "agent_id": {
         "tool": "codex",
@@ -319,6 +341,14 @@ website/docs/apis/java/index.md
         "tool": "codex",
         "id": "01a230f4-0da5-7c51-8bcc-d5f5434830a3",
         "model": "gpt-6.2-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_ddcb42cf3f9a23": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27018-36fc-7c50-aaa1-f9da46bc8ae3",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
     },
