@@ -1,7 +1,5 @@
 fluss-rust/crates/fluss/src/client/metadata.rs
-  s_a01e5681fac2d8::t_ece86280044e4e 357-378
-fluss-rust/crates/fluss/src/client/write/sender/tests/historical_partition.rs
-  s_c4d0e4d944c461::t_bd6a20a15cdaa6 1-1160
+  s_a01e5681fac2d8::t_3a9170c74b619c 357-378
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -13,14 +11,6 @@ fluss-rust/crates/fluss/src/client/write/sender/tests/historical_partition.rs
       "agent_id": {
         "tool": "codex",
         "id": "01a24fcd-1804-7050-82ac-4fcb33e89c16",
-        "model": "gpt-6.3-astra"
-      },
-      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
-    },
-    "s_c4d0e4d944c461": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
         "model": "gpt-6.3-astra"
       },
       "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
