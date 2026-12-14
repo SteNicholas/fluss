@@ -1,0 +1,14 @@
+tools/releasing/create_binary_release.sh
+  h_c2741d62aa4e6d 69-71,73-74,77-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6d65faad61433a33af5a3456cdc9cfb9a354f9af",
+  "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
