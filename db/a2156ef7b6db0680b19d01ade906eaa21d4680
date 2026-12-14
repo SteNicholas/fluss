@@ -1,0 +1,42 @@
+fluss-rust/crates/fluss/src/client/table/scanner.rs
+  s_06d0a7e0886193::t_bda4a4c44d3d2d 3505
+fluss-client/src/main/java/org/apache/fluss/client/table/scanner/log/CompletedFetch.java
+  s_06d0a7e0886193::t_ec5e37f6e7487d 133
+fluss-rust/crates/fluss/src/client/table/log_fetch_buffer.rs
+  s_7abd7af80cfd47::t_2ee3fc9df3d65a 1214
+  s_06d0a7e0886193::t_5a08e9216e7b12 1212-1213
+  s_06d0a7e0886193::t_80ad2c86370e08 1186,1189
+  s_06d0a7e0886193::t_2f3104db6e6494 1228
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "dba2156ef7b6db0680b19d01ade906eaa21d4680",
+  "prompts": {},
+  "sessions": {
+    "s_06d0a7e0886193": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20959-b1db-7613-856f-1f3bfef5ac35",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_7abd7af80cfd47": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2095a-a1dc-77c1-ae6f-c3ce6384bfc0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
+    },
+    "s_a01e5681fac2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fcd-1804-7050-82ac-4fcb33e89c16",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
