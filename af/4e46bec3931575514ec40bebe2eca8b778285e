@@ -16,6 +16,7 @@ fluss-server/src/test/java/org/apache/fluss/server/metadata/TabletServerMetadata
   s_ef9ef00a55c2a1::t_fb4fb6c046e2cf 872
   s_ef9ef00a55c2a1::t_e867e708be829a 364,410,658-660,675-678,680-690,693-723,727,731-733,735-740,751-753,755,757-758,764,771,777-779,782-784,788,790,792-795,808-819,824-827,824-825,826-827,831-833,840-851,853-855,859,867-871,875-878,880,1331-1336
   s_ef9ef00a55c2a1::t_21e79cd345a2b3 796-797
+  s_a01e5681fac2d8::t_2ee1c19e910692 70,78,116,353,355,361-366,410-416,658,679,690,699-700,712,714,715-716,764,777-778,791,809,820-821,839,851-853,867,871-872,874,876-877,880,902-904,1337-1345
 fluss-server/src/main/java/org/apache/fluss/server/metadata/TabletServerMetadataProvider.java
   s_cc96b5f9cb789a::t_e7b3e60d358830 103
 fluss-server/src/main/java/org/apache/fluss/server/metadata/TabletServerMetadataCache.java
@@ -26,6 +27,7 @@ fluss-server/src/main/java/org/apache/fluss/server/metadata/TabletServerMetadata
   s_ef9ef00a55c2a1::t_ce64d84b3dc754 721
   s_ef9ef00a55c2a1::t_375a0ef6bb83d0 585-586,594-595,720
   s_ef9ef00a55c2a1::t_e1aa0c82749d58 405-407
+  s_a01e5681fac2d8::t_3ff1209feddd8b 33,219,226,295,310,313-314,318,344,371-375,396,408-411,522-523,543-551,559,574,582-596,631-632,635-639,697-721
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -40,6 +42,14 @@ fluss-server/src/main/java/org/apache/fluss/server/metadata/TabletServerMetadata
         "model": "gpt-6-astra"
       },
       "human_author": null
+    },
+    "s_a01e5681fac2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fcd-1804-7050-82ac-4fcb33e89c16",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
     },
     "s_cc96b5f9cb789a": {
       "agent_id": {
