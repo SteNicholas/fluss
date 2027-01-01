@@ -1,0 +1,100 @@
+fluss-rust/crates/fluss/src/client/write/idempotence.rs
+  s_5adc9e3ce721d7::t_6a554cbe6a90d1 23,47-53,158,216,321-322,363,373-377,382,390,510,619,621,623,626-627,631,634-636,639-641
+  s_5adc9e3ce721d7::t_3488ab0b30bdda 506-509,511,513-522
+  s_5adc9e3ce721d7::t_ce0e1a4dd208f1 298-303,305-311,319-320,642
+  s_5adc9e3ce721d7::t_e57d66d324fd1a 323-326,385-387,645-648,650-655,657-660,663-665,667
+  s_22a09df2b0b1d7::t_bf1017769d9afc 644
+  s_22a09df2b0b1d7::t_d94a65d33e1ab0 295-297,312-318,649,661-662,666
+fluss-rust/crates/fluss/src/record/arrow.rs
+  s_b885673fe1173e::t_33cb52e4593870 538
+  s_5adc9e3ce721d7::t_c5dec14205003f 3811-3828
+  s_5adc9e3ce721d7::t_ceb78fac732b46 98,369,383-384,386-388,461,463-465,468,473,475-476,539-542,561,563,565,573-575
+  s_5adc9e3ce721d7::t_59a2bc80e4b78f 455-456,3710
+  s_5adc9e3ce721d7::t_446ebf676f981a 48,97,99-100,370,385,466-467,469-472,474,477,533-534,536-537,560,562,564,567,570-571,3925
+  s_5adc9e3ce721d7::t_c8275153928289 494-495,498,506,532,535
+  s_22a09df2b0b1d7::t_62b12497b923d1 3809
+  s_22a09df2b0b1d7::t_010eb525a8c2fd 3810,3829-3831
+fluss-rust/crates/fluss/src/client/write/accumulator.rs
+  s_5adc9e3ce721d7::t_d6aa025a1fb48b 31,1126,1191-1195,1197-1200,1202-1209,1211,1214-1220,1224-1231,1244,1246-1254
+  s_5adc9e3ce721d7::t_f59182ca3980be 2233-2236,2242-2258,2261-2266,2271-2275
+  s_5adc9e3ce721d7::t_1f5428b852f602 2237-2241,2259-2260,2276-2278
+  s_5adc9e3ce721d7::t_8ec0fd0f6b63bc 2267-2270
+  s_5adc9e3ce721d7::t_1159577edf7442 1235-1239
+  s_5adc9e3ce721d7::t_c8275153928289 1232-1233,1240-1241,1245,2302
+  s_5adc9e3ce721d7::t_6c25f703523b3c 905-906
+  s_5adc9e3ce721d7::t_6a554cbe6a90d1 1201
+fluss-rust/crates/fluss/src/client/write/sender.rs
+  s_5adc9e3ce721d7::t_67c066e591ecc3 2593,2597-2599,2601-2606,3901-3912,3917-3934,3941-3956,3963,3966
+  s_5adc9e3ce721d7::t_8ec0fd0f6b63bc 3913-3916,3935-3940,3957-3962
+  s_b885673fe1173e::t_a4cf55c6188130 3964-3965,3967
+fluss-rust/crates/fluss/src/record/log_record_batch.rs
+  s_22a09df2b0b1d7::t_034adde013c87b 1726-1728,1733,1735-1738,1743,1750,1752-1753,1758-1763,1780-1781
+  s_5adc9e3ce721d7::t_446ebf676f981a 21,144,168-176,181,183-189,714
+  s_5adc9e3ce721d7::t_6d079ab97c5a99 1729-1732,1734,1739-1742,1744-1749,1751,1754-1757,1764-1779
+  s_22a09df2b0b1d7::t_5b9acccd2d5ff6 32,145-167,177-180,182,190-192
+fluss-rust/crates/fluss/src/client/write/batch.rs
+  s_22a09df2b0b1d7::t_3332c2235a060e 910-911,953-955,978-979,1014
+  s_5adc9e3ce721d7::t_8ec0fd0f6b63bc 968-969,993-996
+  s_5adc9e3ce721d7::t_ceb78fac732b46 325,339
+  s_5adc9e3ce721d7::t_693bec3ff6db78 914-916,918-929,931-934,939-952,956-967,970-977,980-992,997-1006,1013
+  s_5adc9e3ce721d7::t_c8275153928289 1007-1012
+  s_5adc9e3ce721d7::t_59a2bc80e4b78f 912-913,917,930,935-938
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "2300b2dc6220476aa776f04dbaf8f6f297eac04e",
+  "prompts": {},
+  "sessions": {
+    "s_22a09df2b0b1d7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "c90d8d3f-96dc-43a9-8ee6-d60cd6fd0709",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": null
+    },
+    "s_5adc9e3ce721d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a901-249b-7833-8445-867fa4bd0e66",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    },
+    "s_b885673fe1173e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a201-69ef-7e43-8581-97b18ca1f24a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  },
+  "trace_turns": {
+    "t_010eb525a8c2fd": 3,
+    "t_034adde013c87b": 1,
+    "t_1159577edf7442": 2,
+    "t_1f5428b852f602": 1,
+    "t_3332c2235a060e": 1,
+    "t_3488ab0b30bdda": 2,
+    "t_446ebf676f981a": 1,
+    "t_59a2bc80e4b78f": 1,
+    "t_5b9acccd2d5ff6": 1,
+    "t_67c066e591ecc3": 1,
+    "t_693bec3ff6db78": 1,
+    "t_6a554cbe6a90d1": 2,
+    "t_6c25f703523b3c": 1,
+    "t_6d079ab97c5a99": 1,
+    "t_8ec0fd0f6b63bc": 1,
+    "t_bf1017769d9afc": 10,
+    "t_c5dec14205003f": 1,
+    "t_c8275153928289": 1,
+    "t_ce0e1a4dd208f1": 1,
+    "t_ceb78fac732b46": 1,
+    "t_d6aa025a1fb48b": 1,
+    "t_d94a65d33e1ab0": 21,
+    "t_e57d66d324fd1a": 2,
+    "t_f59182ca3980be": 1
+  }
+}

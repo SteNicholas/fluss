@@ -1,0 +1,159 @@
+website/docs/apis/rust/api-reference.md
+  s_abc589c36407be::t_3d0f79861e3901 66
+  s_abc589c36407be::t_85cf160cafcc1b 61-65,67
+  s_abc589c36407be::t_147f1d928285bf 68
+  s_eabe8dfa92171a::t_01dcae174de55c 29
+fluss-rust/crates/fluss/src/client/write/accumulator.rs
+  s_abc589c36407be::t_85cf160cafcc1b 31,224-226,255,259-281,412-414,545-547,572-576,598,600-609,613-615,944-946,1020,1101-1104,1107-1112,1138,1142-1148,1174-1190,1275-1313,1316-1323,1370-1378,1381-1389,1450,1457,1604,1611
+  s_abc589c36407be::t_32e92a36383db9 1451-1456,1605-1610,1717-1722
+  s_abc589c36407be::t_5ca797855b6c1f 1269-1273,1655,1701,1705-1710,1713-1716,1723
+website/docs/apis/cpp/api-reference.md
+  s_abc589c36407be::t_85cf160cafcc1b 61-65,67
+  s_abc589c36407be::t_7d0810f289aa8b 68
+  s_eabe8dfa92171a::t_cf305c90ab4dfd 37
+  s_abc589c36407be::t_fe026dcc05067a 66
+fluss-rust/bindings/elixir/test/config_test.exs
+  s_abc589c36407be::t_85cf160cafcc1b 299-306
+fluss-rust/bindings/elixir/lib/fluss/config.ex
+  s_abc589c36407be::t_d60580a458099f 324-328
+  s_abc589c36407be::t_f5c52b697f6388 336
+  s_abc589c36407be::t_85cf160cafcc1b 72,115,319-323,329-335
+fluss-rust/bindings/python/fluss/__init__.pyi
+  s_abc589c36407be::t_85cf160cafcc1b 281-284
+fluss-rust/bindings/cpp/src/lib.rs
+  s_abc589c36407be::t_85cf160cafcc1b 97,1461
+fluss-rust/bindings/elixir/native/fluss_nif/src/config.rs
+  s_abc589c36407be::t_85cf160cafcc1b 68,164-166,248,269-278
+  s_abc589c36407be::t_15b7e9f406fc8b 279-280
+website/docs/apis/python/api-reference.md
+  s_abc589c36407be::t_85cf160cafcc1b 55-59
+  s_eabe8dfa92171a::t_3b788f4d2a2c84 30
+  s_abc589c36407be::t_dc2e0ea158c2e2 60-61
+  s_abc589c36407be::t_8d002ec82dc067 62
+fluss-rust/bindings/python/test/test_config.py
+  s_abc589c36407be::t_85cf160cafcc1b 80-91
+fluss-rust/crates/fluss/src/client/write/batch.rs
+  s_abc589c36407be::t_85cf160cafcc1b 21,23-26,44-45,47,70,72,269-272,275-292,357-361,961-1057
+fluss-rust/crates/fluss/src/client/write/idempotence.rs
+  s_abc589c36407be::t_b01c00cd1e4017 22,214,218,220-225,241-256,279,494-504,1239,1255,1293
+  s_eb7f6f17d92512::t_58fa9c2940a734 18,27-40,44,65-151,156,158,164-171,174,176,185-196,209-213,215-217,219,226-240,257-278,280-368,370-374,386,388,392-394,407-410,413-415,426,444-445,463-464,485,491-493,505-510,516,520,565-566,568,574-575,577,586-588,607-609,617-661,666,668,674-675,683-696,701-705,717-718,726-727,766-767,781-782,795-796,807-808,823,879-880,889-890,956,966-967,975-976,978,980-983,1006-1007,1107,1109,1144,1152,1154,1159-1238,1240-1254,1256-1292,1294-1325
+fluss-rust/crates/fluss/src/client/write/mod.rs
+  s_eabe8dfa92171a::t_c75ebb594bdae5 220,238
+fluss-rust/bindings/cpp/src/ffi_converter.hpp
+  s_abc589c36407be::t_85cf160cafcc1b 250-251
+fluss-rust/crates/fluss/src/config.rs
+  s_abc589c36407be::t_e0c31b4eccbb97 222,1262-1266,1270-1272,1277-1279,1284-1286
+  s_abc589c36407be::t_6b55fb2d7e633a 207-215
+  s_abc589c36407be::t_85cf160cafcc1b 29,201-206,216-221,223-224,420-423,506-507,1249-1261
+  s_abc589c36407be::t_32e92a36383db9 1273-1276,1280-1283
+  s_abc589c36407be::t_6b37dee658c788 1267-1269
+  s_abc589c36407be::t_962d3008935e5b 1287
+fluss-rust/crates/fluss/src/record/log_record_batch.rs
+  s_abc589c36407be::t_85cf160cafcc1b 144-167,1721-1747
+  s_abc589c36407be::t_f842b21fe9cd30 1748-1750
+fluss-rust/bindings/python/src/config.rs
+  s_abc589c36407be::t_2213d78419fdc8 518
+  s_abc589c36407be::t_85cf160cafcc1b 170-180,507-517
+fluss-rust/crates/fluss/tests/test_fluss.rs
+  s_abc589c36407be::t_85cf160cafcc1b 41
+fluss-rust/crates/fluss/src/client/write/sender/tests/writer_id_recovery.rs
+  s_abc589c36407be::t_1536abb47aaf13 1760,2445-2477,2480-2481,2483-2485,2487-2489,2491-2493,2495-2500,2502,2504-2535,2557,2559-2561,2563-2572,2576-2580,2583-2677,2718,2723
+  s_abc589c36407be::t_c43f2b8e9957c7 573,584-588,2727
+  s_abc589c36407be::t_695b08f52b154b 580-582
+  s_abc589c36407be::t_1aceb2c1b0db6d 590
+  s_abc589c36407be::t_3580795b2f43b7 589,2684-2705,2708-2717,2719-2720,2725-2726,2729,2732-2743
+  s_eb7f6f17d92512::t_3fb0972eb8ba8e 1-572,574-579,583,591-1759,1761-2444,2744
+  s_abc589c36407be::t_32e92a36383db9 2501,2573-2575
+  s_abc589c36407be::t_c4f5cdd0e4a070 2536-2556,2558,2562
+  s_abc589c36407be::t_76408583c581a5 2581-2582
+  s_abc589c36407be::t_057942dc0bef78 2478-2479,2482,2486,2490,2494,2503
+  s_abc589c36407be::t_fac1a8929c780a 2678-2683,2706-2707,2721-2722,2724,2728,2730-2731
+fluss-rust/crates/fluss/src/rpc/server_connection.rs
+  s_abc589c36407be::t_f36a70670caee3 1044-1045
+  s_abc589c36407be::t_85cf160cafcc1b 1030,1035-1043
+fluss-rust/crates/fluss/src/client/write/broadcast.rs
+  s_abc589c36407be::t_69370f486a1173 159
+  s_eabe8dfa92171a::t_c3c2a94ba0a08d 75-92,144-158,160
+fluss-rust/bindings/cpp/include/fluss.hpp
+  s_abc589c36407be::t_65af93399ea7f5 1845-1846
+fluss-rust/crates/fluss/src/client/connection.rs
+  s_abc589c36407be::t_937a794760da8a 226-233
+fluss-rust/crates/fluss/tests/integration/writer_id_recovery.rs
+  s_abc589c36407be::t_32e92a36383db9 161-165,174-177,184-186,231-233
+  s_abc589c36407be::t_2fbd72098a2a91 135
+  s_abc589c36407be::t_b6fabcca3a98be 125-134,136-137,146,155-160,166-173,187-190,234-237
+  s_eb7f6f17d92512::t_aee5c5101adb34 1-124,138-145,147-154,178-183,191-230,238-252
+fluss-rust/crates/fluss/src/client/write/sender.rs
+  s_abc589c36407be::t_4e00f20007e363 918-922,1205-1212,1335,1388-1397,1400-1402,1760-1761,1874,1998-2012,2207,2259,2399,2461,2798,2889,2941,2987,3294
+  s_abc589c36407be::t_85cf160cafcc1b 34,38,195-221,225,258,283,290-367,371-380,384-386,511-513,545-547,653,739,748-753,762,770-808,813,818,825,915,938-939,942-944,950,953-963,966-968,1004-1005,1020,1038,1047-1053,1065-1078,1099,1113-1116,1132,1143,1150-1156,1170-1199,1204,1213-1220,1226,1229-1237,1257,1259,1263-1272,1275,1279-1280,1287-1288,1290,1292-1295,1330-1334,1336-1338,1343,1348-1370,1373-1377,1380-1387,1398-1399,1403-1416,1419,1446-1452,1458-1465,1484-1488,1604-1611,1711,1718-1721,1742-1759,1762-1768,1770-1777,1779-1788,1790-1811,1820-1822,1824-1827,1860,1863-1866,1868-1873,1875-1878,1912-1914,1936-1997,2013-2016,2119
+fluss-rust/bindings/elixir/guides/log_tables.md
+  s_abc589c36407be::t_2d0bc53ef36d2a 29-46
+fluss-rust/bindings/cpp/test/test_ffi_converter.cpp
+  s_abc589c36407be::t_85cf160cafcc1b 133-141
+  s_abc589c36407be::t_171d389fef7ceb 142-174
+fluss-rust/crates/fluss/src/client/write/writer_client.rs
+  s_abc589c36407be::t_9c21bdf898cd69 311-315
+  s_eb7f6f17d92512::t_f047e6cfc154fb 62,65,166-168,403-566
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "66c5878102487edda10ee0f04501f6128c35aa9a",
+  "prompts": {},
+  "sessions": {
+    "s_abc589c36407be": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "240e7127-a529-42ef-996d-51efa187c74a",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": null
+    },
+    "s_eabe8dfa92171a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e95-ff84-71d3-a542-64a038e4db9d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_eb7f6f17d92512": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29ed5-d8ce-7fb2-bc26-aafccfde1acf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  },
+  "trace_turns": {
+    "t_057942dc0bef78": 71,
+    "t_1536abb47aaf13": 71,
+    "t_171d389fef7ceb": 71,
+    "t_2d0bc53ef36d2a": 71,
+    "t_2fbd72098a2a91": 71,
+    "t_32e92a36383db9": 71,
+    "t_3580795b2f43b7": 72,
+    "t_3d0f79861e3901": 71,
+    "t_4e00f20007e363": 71,
+    "t_5ca797855b6c1f": 71,
+    "t_65af93399ea7f5": 71,
+    "t_69370f486a1173": 71,
+    "t_695b08f52b154b": 72,
+    "t_6b37dee658c788": 71,
+    "t_6b55fb2d7e633a": 71,
+    "t_76408583c581a5": 71,
+    "t_85cf160cafcc1b": 69,
+    "t_937a794760da8a": 71,
+    "t_9c21bdf898cd69": 71,
+    "t_b01c00cd1e4017": 71,
+    "t_b6fabcca3a98be": 71,
+    "t_c43f2b8e9957c7": 72,
+    "t_c4f5cdd0e4a070": 71,
+    "t_d60580a458099f": 71,
+    "t_dc2e0ea158c2e2": 71,
+    "t_e0c31b4eccbb97": 71,
+    "t_fac1a8929c780a": 75,
+    "t_fe026dcc05067a": 71
+  }
+}

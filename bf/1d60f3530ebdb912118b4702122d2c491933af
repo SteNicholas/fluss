@@ -1,0 +1,33 @@
+website/docs/apis/rust/api-reference.md
+  s_eabe8dfa92171a::t_01dcae174de55c 22
+fluss-rust/website/docs/user-guide/rust/api-reference.md
+  s_eabe8dfa92171a::t_52363f8507df2f 23
+fluss-rust/crates/fluss/src/client/write/mod.rs
+  s_eabe8dfa92171a::t_c75ebb594bdae5 220,238
+fluss-rust/crates/fluss/src/client/write/broadcast.rs
+  s_eabe8dfa92171a::t_c3c2a94ba0a08d 75-92,144-158,162
+fluss-rust/website/docs/user-guide/cpp/api-reference.md
+  s_eabe8dfa92171a::t_56e706313561e2 33
+website/docs/apis/python/api-reference.md
+  s_eabe8dfa92171a::t_3b788f4d2a2c84 23
+fluss-rust/website/docs/user-guide/python/api-reference.md
+  s_eabe8dfa92171a::t_2ffc1ff3771ef3 24
+website/docs/apis/cpp/api-reference.md
+  s_eabe8dfa92171a::t_cf305c90ab4dfd 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "bf1d60f3530ebdb912118b4702122d2c491933af",
+  "prompts": {},
+  "sessions": {
+    "s_eabe8dfa92171a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e95-ff84-71d3-a542-64a038e4db9d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}

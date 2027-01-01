@@ -1,0 +1,99 @@
+fluss-rust/crates/fluss/src/client/write/idempotence.rs
+  s_5adc9e3ce721d7::t_ce0e1a4dd208f1 298-321
+  s_22a09df2b0b1d7::t_bf1017769d9afc 664-666,671-680
+  s_22a09df2b0b1d7::t_46df4ab49a2155 667-670
+fluss-rust/crates/fluss/src/client/write/accumulator.rs
+  s_5adc9e3ce721d7::t_c8275153928289 1225-1226,1228-1230,1234,2274
+  s_5adc9e3ce721d7::t_f59182ca3980be 2205-2208,2214-2230,2233-2238,2243-2247
+  s_5adc9e3ce721d7::t_6c25f703523b3c 898-899
+  s_5adc9e3ce721d7::t_8ec0fd0f6b63bc 2239-2242
+  s_5adc9e3ce721d7::t_d6aa025a1fb48b 31,1119,1184-1188,1190-1202,1204,1207-1213,1217-1224,1233,1235-1243
+  s_5adc9e3ce721d7::t_1f5428b852f602 2209-2213,2231-2232,2248-2250
+fluss-rust/crates/fluss/src/record/arrow.rs
+  s_22a09df2b0b1d7::t_62b12497b923d1 3809
+  s_22a09df2b0b1d7::t_010eb525a8c2fd 3810,3829-3831
+  s_5adc9e3ce721d7::t_ceb78fac732b46 98,369,383-384,386-388,461,463-465,468,473,475-476,539-542,561,563,565,573-575
+  s_5adc9e3ce721d7::t_59a2bc80e4b78f 455-456,3710
+  s_5adc9e3ce721d7::t_c8275153928289 494-495,498,506,532,535
+  s_5adc9e3ce721d7::t_446ebf676f981a 48,97,99-100,370,385,466-467,469-472,474,477,533-534,536-537,560,562,564,567,570-571,3925
+  s_5adc9e3ce721d7::t_c5dec14205003f 3811-3828
+  s_b885673fe1173e::t_33cb52e4593870 538
+fluss-rust/crates/fluss/src/client/write/batch.rs
+  s_5adc9e3ce721d7::t_c8275153928289 1017-1022
+  s_22a09df2b0b1d7::t_3332c2235a060e 920-921,963-965,988-989,1024
+  s_5adc9e3ce721d7::t_693bec3ff6db78 924-926,928-939,941-944,949-962,966-977,980-987,990-1002,1007-1016,1023
+  s_5adc9e3ce721d7::t_59a2bc80e4b78f 922-923,927,940,945-948
+  s_5adc9e3ce721d7::t_ceb78fac732b46 335,349
+  s_5adc9e3ce721d7::t_8ec0fd0f6b63bc 978-979,1003-1006
+fluss-rust/crates/fluss/src/client/write/sender.rs
+  s_5adc9e3ce721d7::t_67c066e591ecc3 2590,2594-2596,2598-2603,3715-3726,3731-3748,3755-3770,3777,3780
+  s_b885673fe1173e::t_a4cf55c6188130 3778-3779,3781
+  s_5adc9e3ce721d7::t_8ec0fd0f6b63bc 3727-3730,3749-3754,3771-3776
+website/docs/apis/rust/example/configuration.md
+  s_5adc9e3ce721d7::t_c8275153928289 38
+  s_5adc9e3ce721d7::t_59a2bc80e4b78f 35-37,39
+fluss-rust/crates/fluss/src/record/log_record_batch.rs
+  s_5adc9e3ce721d7::t_6d079ab97c5a99 1729-1732,1734,1739-1742,1744-1749,1751,1754-1757,1764-1779
+  s_22a09df2b0b1d7::t_5b9acccd2d5ff6 32,145-167,177-180,182,190-192
+  s_22a09df2b0b1d7::t_034adde013c87b 1726-1728,1733,1735-1738,1743,1750,1752-1753,1758-1763,1780-1781
+  s_5adc9e3ce721d7::t_446ebf676f981a 21,144,168-176,181,183-189,714
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "e7866c1cfdfd2c9dcccd01191d494ca18b10fc1f",
+  "prompts": {},
+  "sessions": {
+    "s_22a09df2b0b1d7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "c90d8d3f-96dc-43a9-8ee6-d60cd6fd0709",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": null
+    },
+    "s_5adc9e3ce721d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a901-249b-7833-8445-867fa4bd0e66",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    },
+    "s_b885673fe1173e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a201-69ef-7e43-8581-97b18ca1f24a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  },
+  "trace_turns": {
+    "t_010eb525a8c2fd": 3,
+    "t_034adde013c87b": 1,
+    "t_043b13d9af9c53": 10,
+    "t_1f5428b852f602": 1,
+    "t_3332c2235a060e": 1,
+    "t_3a49971d3c4601": 10,
+    "t_446ebf676f981a": 1,
+    "t_46df4ab49a2155": 10,
+    "t_4cdf6b424bf078": 10,
+    "t_59a2bc80e4b78f": 1,
+    "t_5b9acccd2d5ff6": 1,
+    "t_67c066e591ecc3": 1,
+    "t_693bec3ff6db78": 1,
+    "t_6c25f703523b3c": 1,
+    "t_6d079ab97c5a99": 1,
+    "t_8ec0fd0f6b63bc": 1,
+    "t_9607de4d2d70a4": 10,
+    "t_bf1017769d9afc": 10,
+    "t_c5dec14205003f": 1,
+    "t_c8275153928289": 1,
+    "t_ce0e1a4dd208f1": 1,
+    "t_ceb78fac732b46": 1,
+    "t_d6aa025a1fb48b": 1,
+    "t_de62dbdd3328b1": 10,
+    "t_f59182ca3980be": 1
+  }
+}

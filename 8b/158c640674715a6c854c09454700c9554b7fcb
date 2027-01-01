@@ -1,0 +1,53 @@
+fluss-rust/crates/fluss/src/record/arrow.rs
+  s_22a09df2b0b1d7::t_62b12497b923d1 3822
+  s_22a09df2b0b1d7::t_abebb5c30418e3 462
+  s_22a09df2b0b1d7::t_010eb525a8c2fd 3823-3863
+  s_22a09df2b0b1d7::t_01758a16721d5f 98,100
+  s_22a09df2b0b1d7::t_0872416f9edbb5 99,101,370-371,384-391,464-475,552-555,574-578,583-584,586-588
+fluss-rust/crates/fluss/src/client/write/batch.rs
+  s_22a09df2b0b1d7::t_6fbb2f10662490 335,349
+  s_22a09df2b0b1d7::t_3332c2235a060e 920-1019,1021-1023,1030-1032,1037-1058
+  s_22a09df2b0b1d7::t_c80cecf03499b8 1020,1024-1029,1033-1036
+fluss-rust/crates/fluss/src/record/log_record_batch.rs
+  s_22a09df2b0b1d7::t_c85706689bbe1c 1748-1751
+  s_22a09df2b0b1d7::t_5b9acccd2d5ff6 32,144-196,718
+  s_22a09df2b0b1d7::t_034adde013c87b 1730-1747,1752-1787,1800-1807
+  s_22a09df2b0b1d7::t_43b5da8e204633 1788-1799
+fluss-rust/crates/fluss/src/client/write/sender.rs
+  s_22a09df2b0b1d7::t_e0de1225320570 2791
+  s_22a09df2b0b1d7::t_b0a0bcb42a6180 2792-2823,2842-2897,2899-2907
+  s_22a09df2b0b1d7::t_a526c4d59ba638 2824-2841
+  s_22a09df2b0b1d7::t_7ce11bef99c15a 2898
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "8b158c640674715a6c854c09454700c9554b7fcb",
+  "prompts": {},
+  "sessions": {
+    "s_22a09df2b0b1d7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "c90d8d3f-96dc-43a9-8ee6-d60cd6fd0709",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_010eb525a8c2fd": 3,
+    "t_01758a16721d5f": 3,
+    "t_034adde013c87b": 1,
+    "t_0872416f9edbb5": 1,
+    "t_3332c2235a060e": 1,
+    "t_43b5da8e204633": 3,
+    "t_5b9acccd2d5ff6": 1,
+    "t_6fbb2f10662490": 1,
+    "t_7ce11bef99c15a": 3,
+    "t_a526c4d59ba638": 3,
+    "t_abebb5c30418e3": 1,
+    "t_b0a0bcb42a6180": 1,
+    "t_c80cecf03499b8": 3,
+    "t_c85706689bbe1c": 1
+  }
+}

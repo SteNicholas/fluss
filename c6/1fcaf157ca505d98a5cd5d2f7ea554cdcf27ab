@@ -1,0 +1,41 @@
+fluss-rust/crates/fluss/src/client/write/sender.rs
+  s_22a09df2b0b1d7::t_b0a0bcb42a6180 2792-2895
+  s_22a09df2b0b1d7::t_e0de1225320570 2791
+fluss-rust/crates/fluss/src/record/arrow.rs
+  s_22a09df2b0b1d7::t_0872416f9edbb5 98-103,372-373,386-393,466-477,554-557,576-580,585-586,588-590
+  s_22a09df2b0b1d7::t_abebb5c30418e3 464
+fluss-rust/crates/fluss/src/client/write/batch.rs
+  s_22a09df2b0b1d7::t_6fbb2f10662490 335,349
+  s_22a09df2b0b1d7::t_3332c2235a060e 920-1052
+fluss-rust/crates/fluss/src/record/log_record_batch.rs
+  s_22a09df2b0b1d7::t_5b9acccd2d5ff6 32,144-197,719
+  s_22a09df2b0b1d7::t_c85706689bbe1c 1750-1753
+  s_22a09df2b0b1d7::t_034adde013c87b 1731-1749,1754-1804
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "c61fcaf157ca505d98a5cd5d2f7ea554cdcf27ab",
+  "prompts": {},
+  "sessions": {
+    "s_22a09df2b0b1d7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "c90d8d3f-96dc-43a9-8ee6-d60cd6fd0709",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  },
+  "trace_turns": {
+    "t_034adde013c87b": 1,
+    "t_0872416f9edbb5": 1,
+    "t_3332c2235a060e": 1,
+    "t_5b9acccd2d5ff6": 1,
+    "t_6fbb2f10662490": 1,
+    "t_abebb5c30418e3": 1,
+    "t_b0a0bcb42a6180": 1,
+    "t_c85706689bbe1c": 1,
+    "t_ed43ac5d8a1d8b": 1
+  }
+}

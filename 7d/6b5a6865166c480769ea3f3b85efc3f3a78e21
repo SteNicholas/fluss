@@ -1,0 +1,42 @@
+fluss-rust/crates/fluss/src/client/table/scanner.rs
+  s_713990fa89b1b6::t_52eef34b6af977 5500-5627,5632-5669
+  s_713990fa89b1b6::t_54fb98a8be9df0 5628-5631
+  s_713990fa89b1b6::t_d15c37b1135958 5255-5258
+  s_713990fa89b1b6::t_5cd1bc3e4152a7 2193-2196,2536-2538,2713-2720,2754-2759,2761,2788-2831,2842-2845,2852-2866,2932-2937,2939,5462
+  s_713990fa89b1b6::t_986820716058b8 5160-5254,5259-5461,5463-5499
+fluss-rust/crates/fluss/tests/integration/log_table.rs
+  s_713990fa89b1b6::t_21899615f77682 4603-4748,4753-4778,4781-4785,4790-4810
+  s_713990fa89b1b6::t_c0ee5ade1182fb 4749-4752,4786-4789
+  s_713990fa89b1b6::t_81ba6eb1baad36 4779-4780
+fluss-rust/crates/fluss/src/util/mod.rs
+  s_713990fa89b1b6::t_52892d79b52838 282-305
+  s_713990fa89b1b6::t_a601dc8ff49bdc 119-124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "7d6b5a6865166c480769ea3f3b85efc3f3a78e21",
+  "prompts": {},
+  "sessions": {
+    "s_713990fa89b1b6": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "72a74d42-d721-403f-8598-cbf3af0b17cf",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  },
+  "trace_turns": {
+    "t_21899615f77682": 3,
+    "t_52892d79b52838": 3,
+    "t_52eef34b6af977": 3,
+    "t_54fb98a8be9df0": 3,
+    "t_5cd1bc3e4152a7": 3,
+    "t_81ba6eb1baad36": 3,
+    "t_986820716058b8": 3,
+    "t_a601dc8ff49bdc": 3,
+    "t_c0ee5ade1182fb": 3,
+    "t_d15c37b1135958": 3
+  }
+}

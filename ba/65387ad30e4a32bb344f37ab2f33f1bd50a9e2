@@ -1,0 +1,91 @@
+website/docs/apis/cpp/api-reference.md
+  s_eabe8dfa92171a::t_cf305c90ab4dfd 37
+  s_abc589c36407be::t_85cf160cafcc1b 61-67
+fluss-rust/crates/fluss/tests/integration/writer_id_recovery.rs
+  s_eb7f6f17d92512::t_aee5c5101adb34 1-221
+fluss-rust/crates/fluss/src/client/write/idempotence.rs
+  s_eb7f6f17d92512::t_58fa9c2940a734 18,22,27-40,44,65-151,156,158,164-171,174,176,185-196,209-349,351-355,367,369,373-375,388-391,394-396,407,425-426,444-445,466,472-485,491,495,540-541,543,549-550,552,561-563,582-584,592-636,641,643,649-650,658-671,676-680,692-693,701-702,741-742,756-757,770-771,782-783,798,854-855,864-865,931,941-942,950-951,953,955-958,981-982,1082,1084,1119,1127,1129,1134-1300
+fluss-rust/crates/fluss/src/client/write/sender/tests/writer_id_recovery.rs
+  s_eb7f6f17d92512::t_3fb0972eb8ba8e 1-2476
+fluss-rust/crates/fluss/src/client/write/broadcast.rs
+  s_eabe8dfa92171a::t_c3c2a94ba0a08d 75-92,144-158,162
+website/docs/apis/rust/api-reference.md
+  s_eabe8dfa92171a::t_01dcae174de55c 29
+  s_abc589c36407be::t_85cf160cafcc1b 61-67
+fluss-rust/crates/fluss/src/client/write/mod.rs
+  s_eabe8dfa92171a::t_c75ebb594bdae5 220,238
+website/docs/apis/python/api-reference.md
+  s_eabe8dfa92171a::t_3b788f4d2a2c84 30
+  s_abc589c36407be::t_85cf160cafcc1b 55-61
+fluss-rust/crates/fluss/src/client/write/writer_client.rs
+  s_eb7f6f17d92512::t_f047e6cfc154fb 62,65,166-168,398-561
+fluss-rust/crates/fluss/src/client/write/accumulator.rs
+  s_abc589c36407be::t_85cf160cafcc1b 31,224-226,255,259-281,412-414,545-547,572-576,598,600-609,613-615,944-946,1020,1101-1104,1107-1112,1138,1142-1148,1174-1190,1269-1277,1279-1307,1310-1317,1364-1372,1375-1383,1444-1446,1593-1595
+fluss-rust/bindings/cpp/src/ffi_converter.hpp
+  s_abc589c36407be::t_85cf160cafcc1b 250-251
+fluss-rust/bindings/python/test/test_config.py
+  s_abc589c36407be::t_85cf160cafcc1b 80-91
+fluss-rust/crates/fluss/src/client/write/batch.rs
+  s_abc589c36407be::t_85cf160cafcc1b 21,23-26,44-45,47,70,72,269-272,275-292,357-361,961-1057
+fluss-rust/bindings/cpp/test/test_ffi_converter.cpp
+  s_abc589c36407be::t_85cf160cafcc1b 133-141
+fluss-rust/bindings/python/src/config.rs
+  s_abc589c36407be::t_85cf160cafcc1b 170-180,507-517
+fluss-rust/crates/fluss/src/record/log_record_batch.rs
+  s_abc589c36407be::t_85cf160cafcc1b 144-167,1721-1747
+fluss-rust/crates/fluss/src/client/write/sender.rs
+  s_abc589c36407be::t_85cf160cafcc1b 34,38,195-221,225,258,283,290-367,371-380,384-386,511-513,545-547,653,739,748-753,762,770-808,813,818,825,915,918,934-935,938-940,946,949-959,962-964,1000-1001,1012,1016,1030,1034,1043-1049,1061-1074,1095,1109-1112,1128,1135,1139,1146-1152,1166-1195,1200,1208-1233,1253,1255,1259-1268,1271,1275-1276,1283-1284,1286,1288-1291,1326-1333,1338,1343-1365,1368-1396,1399-1401,1404,1431-1437,1443-1450,1469-1473,1589-1596,1696,1703-1706,1727-1754,1756-1763,1765-1774,1776-1797,1806-1808,1810-1813,1846,1849-1852,1854-1865,1899-1901,1923-1988,2091
+fluss-rust/crates/fluss/src/config.rs
+  s_abc589c36407be::t_85cf160cafcc1b 29,201-220,416-419,502-503,1245-1257
+fluss-rust/bindings/cpp/src/lib.rs
+  s_abc589c36407be::t_85cf160cafcc1b 97,1461
+fluss-rust/bindings/elixir/native/fluss_nif/src/config.rs
+  s_abc589c36407be::t_85cf160cafcc1b 68,164-166,248,269-275,278
+fluss-rust/bindings/python/fluss/__init__.pyi
+  s_abc589c36407be::t_85cf160cafcc1b 281-284
+fluss-rust/bindings/cpp/include/fluss.hpp
+  s_abc589c36407be::t_85cf160cafcc1b 1794-1795
+fluss-rust/bindings/elixir/lib/fluss/config.ex
+  s_abc589c36407be::t_85cf160cafcc1b 72,115,319-334
+fluss-rust/crates/fluss/tests/test_fluss.rs
+  s_abc589c36407be::t_85cf160cafcc1b 41
+fluss-rust/bindings/elixir/test/config_test.exs
+  s_abc589c36407be::t_85cf160cafcc1b 299-306
+fluss-rust/crates/fluss/src/rpc/server_connection.rs
+  s_abc589c36407be::t_85cf160cafcc1b 1030,1035-1043
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "ba65387ad30e4a32bb344f37ab2f33f1bd50a9e2",
+  "prompts": {},
+  "sessions": {
+    "s_abc589c36407be": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "240e7127-a529-42ef-996d-51efa187c74a",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_eabe8dfa92171a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e95-ff84-71d3-a542-64a038e4db9d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_eb7f6f17d92512": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29ed5-d8ce-7fb2-bc26-aafccfde1acf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  },
+  "trace_turns": {
+    "t_85cf160cafcc1b": 69
+  }
+}
